@@ -1,0 +1,1 @@
+<sup>*</sup> The manuscript version of SCARlink uses Seurat v4 ArchR 1.0.2. The new Seurat v5 installation is also compatible with SCARlink.
